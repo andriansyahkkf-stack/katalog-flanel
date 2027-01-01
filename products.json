@@ -1,0 +1,56 @@
+[
+  {
+    "id": "busy-book-petualangan",
+    "nama": "Busy Book Flanel Petualangan",
+    "foto": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600&h=600&fit=crop&auto=format&q=80",
+    "harga": 85000,
+    "usia": "1-3 tahun",
+    "manfaat": "Melatih motorik halus, mengenal warna dan bentuk, serta meningkatkan fokus anak melalui aktivitas buka-tutup dan mencocokkan.",
+    "ukuran": "20 x 20 cm (8 halaman)"
+  },
+  {
+    "id": "puzzle-angka-flanel",
+    "nama": "Puzzle Angka Flanel 1-10",
+    "foto": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&h=600&fit=crop&auto=format&q=80",
+    "harga": 65000,
+    "usia": "2-4 tahun",
+    "manfaat": "Mengenalkan angka dan konsep berhitung dasar, melatih koordinasi mata-tangan, serta membangun kemampuan memecahkan masalah.",
+    "ukuran": "30 x 30 cm"
+  },
+  {
+    "id": "boneka-jari-hewan",
+    "nama": "Boneka Jari Hewan Ternak",
+    "foto": "https://images.unsplash.com/photo-1560961911-ba7ef651a56c?w=600&h=600&fit=crop&auto=format&q=80",
+    "harga": 55000,
+    "usia": "2-5 tahun",
+    "manfaat": "Merangsang imajinasi dan kemampuan bercerita, mengenal nama hewan dan suaranya, serta melatih keterampilan sosial lewat bermain peran.",
+    "ukuran": "8 x 6 cm per boneka (isi 5)"
+  },
+  {
+    "id": "papan-huruf-flanel",
+    "nama": "Papan Huruf Flanel A-Z",
+    "foto": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=600&h=600&fit=crop&auto=format&q=80",
+    "harga": 90000,
+    "usia": "3-6 tahun",
+    "manfaat": "Mengenalkan huruf alfabet dan fonik dasar, mendukung persiapan membaca, serta melatih daya ingat melalui permainan tempel.",
+    "ukuran": "35 x 45 cm"
+  },
+  {
+    "id": "jam-belajar-flanel",
+    "nama": "Jam Belajar Flanel",
+    "foto": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=600&h=600&fit=crop&auto=format&q=80",
+    "harga": 70000,
+    "usia": "4-7 tahun",
+    "manfaat": "Mengenalkan konsep waktu (jam dan menit), melatih pemahaman angka, serta membangun kebiasaan menghargai waktu sejak dini.",
+    "ukuran": "28 x 28 cm"
+  },
+  {
+    "id": "set-memasak-flanel",
+    "nama": "Set Memasak Flanel Mini",
+    "foto": "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&h=600&fit=crop&auto=format&q=80",
+    "harga": 75000,
+    "usia": "3-6 tahun",
+    "manfaat": "Mengembangkan kreativitas dan imajinasi, mengenal jenis makanan dan warna, serta melatih motorik halus lewat kegiatan potong-tempel.",
+    "ukuran": "Paket 12 potong (wadah 20 x 15 cm)"
+  }
+]
